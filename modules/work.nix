@@ -29,6 +29,13 @@
           uv
           vault
         ];
+
+        # Token lives in ~/.cargo/credentials.toml (not in the Nix store).
+        file.".cargo/config.toml".text = ''
+          [registries.cloudsmith]
+          index = "sparse+https://cargo.dev.dl.iceye.com/"
+          credential-provider = "cargo:token"
+        '';
       };
 
       programs = {
