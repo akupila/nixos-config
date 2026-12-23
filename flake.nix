@@ -65,6 +65,7 @@
           ./modules/default.nix
           ./modules/darwin.nix
           ./modules/work.nix
+          ./modules/work-ecdsa.nix
         ];
       };
 
